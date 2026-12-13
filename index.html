@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Image Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>My Image Gallery</h1>
+    <p>Click any picture to view it full size.</p>
+  </header>
+
+  <nav class="filters" aria-label="Filter images by category">
+    <button type="button" class="filter-btn active" data-filter="all">All</button>
+    <button type="button" class="filter-btn" data-filter="Food">Food</button>
+    <button type="button" class="filter-btn" data-filter="Festival">Festival</button>
+    <button type="button" class="filter-btn" data-filter="Cartoons">Cartoons</button>
+  </nav>
+
+  <main class="gallery">
+    <figure class="item" data-category="Food">
+      <img src="images/food1.jpg" alt="South Indian meal served on a banana leaf" loading="lazy">
+      <figcaption>South Indian Meals</figcaption>
+    </figure>
+    <figure class="item" data-category="Festival">
+      <img src="images/fest1.jpg" alt="People celebrating Holi with colorful powder" loading="lazy">
+      <figcaption>Holi</figcaption>
+    </figure>
+    <figure class="item" data-category="Cartoons">
+      <img src="images/Shin.jpg" alt="Shinchan cartoon character" loading="lazy">
+      <figcaption>Shinchan</figcaption>
+    </figure>
+    <figure class="item" data-category="Food">
+      <img src="images/food2.jpg" alt="Chocolate dessert with raspberries" loading="lazy">
+      <figcaption>Chocolate Dessert</figcaption>
+    </figure>
+    <figure class="item" data-category="Festival">
+      <img src="images/fest2.jpg" alt="Festival fireworks lighting up the night sky" loading="lazy">
+      <figcaption>Festival Fireworks</figcaption>
+    </figure>
+    <figure class="item" data-category="Cartoons">
+      <img src="images/Chota.jpg" alt="Chota Bheem cartoon character" loading="lazy">
+      <figcaption>Chota Bheem</figcaption>
+    </figure>
+    <figure class="item" data-category="Food">
+      <img src="images/food3.jpg" alt="Chicken biryani in a serving bowl" loading="lazy">
+      <figcaption>Chicken Biryani</figcaption>
+    </figure>
+    <figure class="item" data-category="Festival">
+      <img src="images/fest3.jpg" alt="Dussehra Ravana effigy burning during celebration" loading="lazy">
+      <figcaption>Dussehra</figcaption>
+    </figure>
+    <figure class="item" data-category="Cartoons">
+      <img src="images/Mick.jpg" alt="Mickey Mouse cartoon character" loading="lazy">
+      <figcaption>Mickey Mouse</figcaption>
+    </figure>
+  </main>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" aria-hidden="true">
+    <button type="button" class="close" id="close" aria-label="Close">&times;</button>
+    <button type="button" class="nav prev" id="prev" aria-label="Previous image">&#10094;</button>
+    <figure class="lightbox-content">
+      <img id="lightbox-img" src="" alt="">
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+    <button type="button" class="nav next" id="next" aria-label="Next image">&#10095;</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
